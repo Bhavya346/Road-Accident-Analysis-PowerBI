@@ -4,7 +4,7 @@ An interactive Power BI dashboard designed to explore road-accident casualties t
 
 ## Dashboard preview
 
-![Road Accident Analysis Dashboard](dashboard-preview.png)
+![Road Accident Analysis dashboard](assets/dashboard-preview.png)
 
 ## Project files
 
